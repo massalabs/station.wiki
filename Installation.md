@@ -36,10 +36,16 @@ sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/massa'
 sudo brew services start dnsmasq
 ```
 
-6. Get in the directory you downloaded Thyra and start Thyra
+6. Get in the directory you downloaded Thyra and start Thyra using the binary you downloaded in step 1
 
+For a Mac with an Intel CPU, it should be:
 ```sh
-./thyra_server
+./thyra-server_darwin_amd64
+```
+
+And for a Mac with an Apple Silicon CPU, it should be:
+```sh
+./thyra-server_darwin_arm64
 ```
 
 You now should be able to access Thyra using your web browser at `http://my.massa/thyra/wallet/index.html`.
