@@ -1,0 +1,54 @@
+# Work in progress
+
+**This wiki is still WIP and some information might be missing. For now, refer to Thyra [README](https://github.com/massalabs/thyra/tree/demo-it2#-get-the-last-version-of-thyra-server-) for installation process.**
+
+# Installation
+
+Currently, Thyra can be installed using prebuilt binaries. We might support other installation process later.
+
+### MacOS
+
+1. Download the MacOS binary corresponding to your system in the [Releases](https://github.com/massalabs/thyra/releases) section.
+
+Note: if you are using an Intel CPU, you need to download the `amd64` version, if you have an Apple Silicon CPU (M1, M1 Pro, M2...) you need to download the `arm64` version.
+
+2. Install `dnsmasq` using `Homebrew`. If `Homebrew` isn't installed on your computer, install it using the instructions available [here](https://brew.sh).
+
+```sh
+brew install dnsmasq
+```
+
+3. Create `dnsmasq` config for `*.massa`
+
+```sh
+echo 'address=/.massa/127.0.0.1' >> $(brew --prefix)/etc/dnsmasq.d/massa.conf
+```
+
+4. Add your nameserver to resolvers
+
+```sh
+sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/massa'
+```
+
+5. Restart `dnsmasq`
+
+```sh
+sudo brew services start dnsmasq
+```
+
+6. Get in the directory you downloaded Thyra and start Thyra
+
+```sh
+./thyra_server
+```
+
+You now should be able to access Thyra using your web browser at `http://my.massa/thyra/wallet/index.html`.
+In case of error, feel free to [open an issue](https://github.com/massalabs/thyra/issues/new) describing your problem. 
+
+### Linux
+
+
+
+### Windows
+
+
