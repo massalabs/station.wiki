@@ -55,7 +55,54 @@ In case of error, feel free to [open an issue](https://github.com/massalabs/thyr
 
 ### Linux
 
+#### Disclaimer
+For now, this installation process has been tested on Ubuntu 22.04 and might not work on other distribution. Feel free to [open an issue](https://github.com/massalabs/thyra/issues/new) describing your problem if you face any.
 
+#### Ubuntu 
+
+1. Download the Linux binary from the asset section of the [latest Release](https://github.com/massalabs/thyra/releases/latest).
+
+2. Replace the used DNS by `NetworkManager` to use `dnsmasq`
+
+```sh
+sudo sed -i "s/keyfile/keyfile\ndns=dnsmasq/g" "/etc/NetworkManager/NetworkManager.conf"
+```
+
+3. Make sure `dnsmasq` configuration directory exist
+
+```sh
+sudo mkdir -p "/etc/NetworkManager/dnsmasq.d/"
+```
+
+4. Create `dnsmasq` config for `*.massa`
+
+```sh
+echo "address=/.massa/127.0.0.1" | sudo tee /etc/NetworkManager/dnsmasq.d/massa.conf > /dev/null
+```
+
+5. Update `/etc/resolv.conf` simlink to use `NetworkManager`
+
+```sh
+sudo rm "/etc/resolv.conf"
+sudo ln -s "/var/run/NetworkManager/resolv.conf" "/etc/resolv.conf"
+```
+
+6. Restart NetworkManager
+
+```sh
+sudo systemctl restart NetworkManager
+```
+
+7. Get in the directory you downloaded Thyra and start Thyra using the binary you downloaded in step 1
+
+```sh
+./thyra-server_linux_amd64
+```
+
+If you get the following error: `listen tcp :80: bind: permission denied`, you might need to run the previous command as `sudo` or change the http port using the `-http-port` and https port using the `-https-port` arguments.
+
+You now should be able to access Thyra using your web browser at `http://my.massa/thyra/wallet/index.html`.
+In case of error, feel free to [open an issue](https://github.com/massalabs/thyra/issues/new) describing your problem. 
 
 ### Windows
 
