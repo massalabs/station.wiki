@@ -112,14 +112,15 @@ In case of error, feel free to [open an issue](https://github.com/massalabs/thyr
 
 3. [Configure Acrylic DNS Proxy](https://mayakron.altervista.org/support/acrylic/Windows10Configuration.htm)
 
-4. Open Acrylic config file: Start > Programs > Acrylic DNS Proxy > Edit Custom Hosts File (AcrylicHosts.txt)
+4. Open Acrylic config file: Open Acrylic DNS Proxy UI > File > Open Acrylic Hosts
 
 5. Add `*.massa` top level domain to `AcrylicHosts.txt`: 
 ```txt
 127.0.0.1   *.massa
 ```
+Make sure to save using CTRL+S.
 
-6. Restart Acrylic: Start > Programs > Acrylic DNS Proxy > Restart Acrylic Service
+6. Restart Acrylic: Open Acrylic DNS Proxy UI > Actions > Restart Acrylic Service
 
 7. Start Thyra by executing the binary you downloaded during step 1
 
