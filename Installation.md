@@ -106,4 +106,23 @@ In case of error, feel free to [open an issue](https://github.com/massalabs/thyr
 
 ### Windows
 
+1. Download the Windows binary from the asset section of the [latest Release](https://github.com/massalabs/thyra/releases/latest).
+
+2. [Install Acrylic](https://mayakron.altervista.org/support/acrylic/Home.htm)
+
+3. [Configure Acrylic DNS Proxy](https://mayakron.altervista.org/support/acrylic/Windows10Configuration.htm)
+
+4. Open Acrylic config file: Start > Programs > Acrylic DNS Proxy > Edit Custom Hosts File (AcrylicHosts.txt)
+
+5. Add `*.massa` top level domain to `AcrylicHosts.txt`: 
+```txt
+127.0.0.1   *.massa
+```
+
+6. Restart Acrylic: Start > Programs > Acrylic DNS Proxy > Restart Acrylic Service
+
+7. Start Thyra by executing the binary you downloaded during step 1
+
+You now should be able to access Thyra using your web browser at `http://my.massa/thyra/wallet/index.html`.
+In case of error, feel free to [open an issue](https://github.com/massalabs/thyra/issues/new) describing your problem. 
 
