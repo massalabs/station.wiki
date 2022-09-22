@@ -19,7 +19,10 @@ Note: if you are using an Intel CPU, you need to download the `amd64` version, i
 brew install dnsmasq
 ```
 
-From there, paste below cmd on your terminal. 
+
+From there, paste below cmd on your terminal.
+
+
 3. Create `dnsmasq` config for `*.massa`
 
 ```sh
