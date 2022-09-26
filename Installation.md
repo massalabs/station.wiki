@@ -31,6 +31,7 @@ echo 'address=/.massa/127.0.0.1' >> $(brew --prefix)/etc/dnsmasq.d/massa.conf
 4. Add your nameserver to resolvers
 
 ```sh
+sudo mkdir -p /etc/resolver
 sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/massa'
 ```
 
@@ -40,7 +41,19 @@ sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/massa'
 brew services start dnsmasq
 ```
 
-6. Get in the directory you downloaded Thyra and start Thyra using the binary you downloaded in step 1
+6. Get in the directory you downloaded Thyra and run the following command:
+
+For a Mac with an Intel CPU:
+```sh
+chmod +x ./thyra-server_darwin_amd64
+```
+
+And for a Mac with an Apple Silicon CPU:
+```sh
+chmod +x ./thyra-server_darwin_arm64
+```
+
+7. Start Thyra using the binary you downloaded in step 1
 
 For a Mac with an Intel CPU, it should be:
 ```sh
@@ -95,7 +108,13 @@ sudo ln -s "/var/run/NetworkManager/resolv.conf" "/etc/resolv.conf"
 sudo systemctl restart NetworkManager
 ```
 
-7. Get in the directory you downloaded Thyra and start Thyra using the binary you downloaded in step 1
+7. Get in the directory you downloaded Thyra and run the following command:
+
+```sh
+chmod +x ./thyra-server_linux_amd64
+```
+
+8. start Thyra using the binary you downloaded in step 1
 
 ```sh
 ./thyra-server_linux_amd64
