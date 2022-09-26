@@ -34,7 +34,7 @@ sudo bash -c 'echo "nameserver 127.0.0.1" > /etc/resolver/massa'
 5. Restart `dnsmasq`
 
 ```sh
-brew services start dnsmasq
+sudo brew services start dnsmasq
 ```
 
 6. Get in the directory you downloaded Thyra and run the following command:
