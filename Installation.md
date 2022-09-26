@@ -12,9 +12,8 @@ Currently, Thyra can be installed using prebuilt binaries. We might support othe
 
 Note: if you are using an Intel CPU, you need to download the `amd64` version, if you have an Apple Silicon CPU (M1, M1 Pro, M2...) you need to download the `arm64` version.
 
-2. Install `dnsmasq` using `Homebrew`. 
-* If `Homebrew` isn't installed on your computer, install it using the instructions available [here](https://brew.sh).
-* Otherwise, Open a terminal and run the following command:
+2. Install `dnsmasq` using `Homebrew`. If `Homebrew` isn't installed on your computer, install it using the instructions available [here](https://brew.sh).
+* Open a terminal and run the following command:
 ```sh
 brew install dnsmasq
 ```
