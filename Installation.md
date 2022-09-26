@@ -1,7 +1,3 @@
-# Work in progress
-
-**This wiki is still WIP and some information might be missing. For now, refer to Thyra [README](https://github.com/massalabs/thyra/tree/demo-it2#-get-the-last-version-of-thyra-server-) for installation process.**
-
 # Installation
 
 Currently, Thyra can be installed using prebuilt binaries. We might support other installation process later.
