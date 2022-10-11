@@ -4,19 +4,15 @@ With Thyra web on chain, you can deploy decentralized application:
 
 Your frontend application can interact with your smart contract by signing transaction. To secure the transaction, the user will be asked to enter its wallet password. For this, the application must call a Thyra API endpoint: `/cmd/executeFunction`.
 
-Exemple:
+To see the full API documentation run this command:
 
 ```
-curl --location --request POST 'localhost/cmd/executeFunction' \
---header 'Authorization: test' \
---header 'Content-Type: application/json' \
---data-raw '{
-    "nickname": "myName",
-    "name": "setResolver",
-    "at": "A11jkDPTcdhkqGg9VoKsTwAkBwZeSHQw7wJqQYKrNesKnjnFejuR",
-    "args": "{ \"name\": \"\", \"address\":  \"\" }"
-}'
+docker run -p 81:8080 -e SWAGGER_JSON=/swagger.yml -v /full_path_to_thyra/api/swagger/server/restapi/resource/swagger.yml:/swagger.yml swaggerapi/swagger-ui
 ```
+
+(dont forget to replace `full_path_to_thyra`)
+
+And navigate to http://localhost:81
 
 To debug your application, you can call the node (set params.start.period accordingly):
 
