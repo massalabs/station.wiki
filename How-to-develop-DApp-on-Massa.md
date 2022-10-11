@@ -1,8 +1,8 @@
-With Thyra web on chain, you can deploy decentralized application: 
+With Thyra web on chain, you can deploy decentralized applications: 
 - deploy website through Thyra web on chain (https://github.com/massalabs/thyra#-web-on-chain)
 - deploy smart contracts
 
-Your frontend application can interact with your smart contract by signing transaction. To secure the transaction, the user will be asked to enter its wallet password. For this, the application must call a Thyra API endpoint: `/cmd/executeFunction`.
+Your frontend application can interact with your smart contract by signing a transaction. To secure the transaction, the user will be asked to enter its wallet password. For this, the application must call a Thyra API endpoint: `/cmd/executeFunction`.
 
 To see the full API documentation run this command:
 
