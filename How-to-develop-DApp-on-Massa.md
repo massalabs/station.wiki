@@ -10,7 +10,7 @@ To see the full API documentation run this command:
 docker run -p 81:8080 -e SWAGGER_JSON=/swagger.yml -v /full_path_to_thyra/api/swagger/server/restapi/resource/swagger.yml:/swagger.yml swaggerapi/swagger-ui
 ```
 
-(dont forget to replace `full_path_to_thyra`)
+(dont forget to replace `full_path_to_thyra` by the path of Thyra in your computer)
 
 And navigate to http://localhost:81
 
