@@ -14,6 +14,8 @@ docker run -p 81:8080 -e SWAGGER_JSON=/swagger.yml -v /full_path_to_thyra/api/sw
 
 And navigate to http://localhost:81
 
+Or simply navigate to <https://massa-thyra.stoplight.io/docs/thyra/gupnaaemc7rao-thyra-server>.
+
 To debug your application, you can call the node (set params.start.period accordingly):
 
 ```
