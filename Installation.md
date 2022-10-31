@@ -1,3 +1,5 @@
+*This latest installation process is described here: https://github.com/massalabs/thyra/blob/main/INSTALLATION.md*
+
 # Installation
 
 Currently, Thyra can be installed using prebuilt binaries. We might support other installation process later.
