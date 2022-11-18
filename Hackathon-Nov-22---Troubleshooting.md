@@ -11,5 +11,7 @@ To get coins, you need to create a wallet on Thyra and share your address with a
 
 Sometimes if you have deployed a website without enough coins, it will break the display of all your websites on your wallet, you should then use a different wallet
 
-## Args function 
+### Massa Web3 and thyra
+
+When you use massa-web3 in a website that is uploaded on thyra and you want to access it you have to change in URL : http or https
 
