@@ -11,4 +11,4 @@ To get coins, you need to create a wallet on Thyra and share your address with a
 
 ## Args function 
 
-## 
+### Sometimes if you have deployed a website without enough coins, it will break the display of all your websites on your wallet, you should then use a different wallet
