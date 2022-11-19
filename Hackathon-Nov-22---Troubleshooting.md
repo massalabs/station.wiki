@@ -1,5 +1,8 @@
-#
-asc assembly/index.ts --target release --exportRuntime -o build/index.wasm && asc --transform @massalabs/as-transformer/file2base64.js assembly/main.ts --target release --exportRuntime -o build/main.wasm
+# Smart contract
+## how to build a custom smart contract manually (only if what you want to do with build command from an massa-sc-toolkit initialized project and it's not complex enough to handle your use case) ?
+asc assembly/index.ts --target release --exportRuntime -o build/index.wasm
+
+
 
 
 # Decentralised web 
