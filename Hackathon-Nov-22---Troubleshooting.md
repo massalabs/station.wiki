@@ -1,3 +1,7 @@
+#
+asc assembly/index.ts --target release --exportRuntime -o build/index.wasm && asc --transform @massalabs/as-transformer/file2base64.js assembly/main.ts --target release --exportRuntime -o build/main.wasm
+
+
 # Decentralised web 
 ## Wallets 
 ### Limitations
